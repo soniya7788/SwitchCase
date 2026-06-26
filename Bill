@@ -1,0 +1,35 @@
+package switchTasks;
+
+public class SwitchTask1 {
+
+	public static void main(String args[]) {
+		
+		String area="Commercial";
+		int billPerUnit;
+		int units=10;
+		
+		switch(area) {
+		
+		case "Domestic":
+			billPerUnit=50;
+			System.out.println("Your Total unts are "
+			System.out.println("Your Electricity Bill is --> "+(units*billPerUnit));
+			break;
+		
+		case "Commercial":
+			billPerUnit=100;
+			System.out.println("Your Electricity Bill is --> "+(units*billPerUnit));
+			break;
+			
+		case "Industrial":
+			billPerUnit=150;
+			System.out.println("Your Electricity Bill is --> "+(units*billPerUnit));
+			break;
+			
+		}
+
+
+		OUTPUT:
+Your Electricity Bill is --> 1000
+	}
+}
